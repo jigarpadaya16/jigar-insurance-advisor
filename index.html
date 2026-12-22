@@ -73,7 +73,7 @@
       <details><summary>मुझे कौन-सा बीमा लेना चाहिए?</summary><p>यह आपकी उम्र, परिवार की जिम्मेदारियों, आय, बजट और जरूरतों पर निर्भर करता है। बिना जानकारी लिए कोई एक योजना सभी के लिए सही नहीं होती।</p></details>
       <details><summary>क्या WhatsApp पर जानकारी ले सकता/सकती हूँ?</summary><p>हाँ। आप WhatsApp पर संदेश भेज सकते हैं या नीचे दिया गया enquiry form भर सकते हैं।</p></details>
       <details><summary>क्या SIP में रिटर्न की गारंटी होती है?</summary><p>SIP बाजार से जुड़े निवेश का तरीका है। इसमें बाजार जोखिम रहता है और रिटर्न की गारंटी नहीं होती।</p></details>
-      <details><summary>Enquiry भेजने के बाद क्या होगा?</summary><p>आपकी जानकारी WhatsApp संदेश में खुलेगी। कृपया WhatsApp में Send दबाएँ। यह form अभी ऑनलाइन CRM में enquiry save नहीं करता।</p></details>
+      <details><summary>Enquiry भेजने के बाद क्या होगा?</summary><p>आपकी जानकारी WhatsApp संदेश में खुलेगी। कृपया WhatsApp में Send दबाएँ। यह form enquiry को CRM Google Sheet में भेजता है। WhatsApp में Send दबाकर हमें संदेश भेजें।</p></details>
       <details><summary>क्या FD और बीमा एक ही चीज हैं?</summary><p>नहीं। FD जमा/बचत उत्पाद है, जबकि बीमा सुरक्षा या अन्य पॉलिसी लाभों के लिए होता है। दोनों की शर्तें अलग-अलग होती हैं।</p></details>
     </div></div></section>
     <section id="about"><div class="wrap about-grid">
@@ -91,7 +91,7 @@
           <div class="field"><label for="requirement">आप किस विषय में सलाह चाहते हैं? *</label><select id="requirement" name="requirement" required><option value="">Select one</option><option>जीवन बीमा (Life Insurance)</option><option>स्वास्थ्य बीमा (Health Insurance)</option><option>रिटायरमेंट प्लानिंग</option><option>बच्चों की शिक्षा योजना</option><option>Savings / SIP</option><option>फिक्स्ड डिपॉजिट (FD)</option><option>Other</option></select></div>
           <div class="field"><label for="method">आपसे किस माध्यम से संपर्क करें?</label><select id="method" name="method"><option>WhatsApp</option><option>Phone Call</option><option>Email</option></select></div>
           <div class="field full"><label for="message">आपका सवाल या मिलने का सुविधाजनक समय (वैकल्पिक)</label><textarea id="message" name="message" maxlength="1000" placeholder="अपना सवाल या मिलने का सुविधाजनक दिन/समय लिखें।"></textarea></div>
-          <p class="form-note">नीचे क्लिक करके आप अपनी जानकारी enquiry का जवाब देने के लिए Jigar Insurance Advisor के साथ साझा करने की सहमति देते हैं। कृपया यहाँ पॉलिसी नंबर, पहचान दस्तावेज़ या संवेदनशील वित्तीय जानकारी न लिखें। यह form WhatsApp खोलता है; अभी enquiry ऑनलाइन CRM में save नहीं होती।</p>
+          <p class="form-note">नीचे क्लिक करके आप अपनी जानकारी enquiry का जवाब देने के लिए Jigar Insurance Advisor के साथ साझा करने की सहमति देते हैं। कृपया यहाँ पॉलिसी नंबर, पहचान दस्तावेज़ या संवेदनशील वित्तीय जानकारी न लिखें। Form submit करने पर enquiry CRM Google Sheet में भेजी जाएगी और WhatsApp संदेश भी खुलेगा। WhatsApp में Send दबाना जरूरी है।</p>
           <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
           <button class="btn btn-gold form-submit" type="submit">मेरी Enquiry WhatsApp पर भेजें</button>
         </form>
@@ -118,15 +118,41 @@
     document.getElementById('enquiry-form').addEventListener('submit',function(e){
       e.preventDefault(); if(!this.reportValidity()) return;
       const d = new FormData(this);
+      const payload = {
+        name: String(d.get('name') || '').trim(),
+        phone: String(d.get('phone') || '').trim(),
+        email: String(d.get('email') || '').trim(),
+        city: String(d.get('city') || '').trim(),
+        requirement: String(d.get('requirement') || '').trim(),
+        method: String(d.get('method') || '').trim(),
+        message: String(d.get('message') || '').trim()
+      };
       const msg = [
         'New enquiry - Jigar Insurance Advisor',
-        'Name: '+d.get('name'),'Mobile: '+d.get('phone'),'Email: '+(d.get('email')||'Not provided'),
-        'City: '+(d.get('city')||'Not provided'),'Requirement: '+d.get('requirement'),
-        'Preferred contact: '+d.get('method'),'Message: '+(d.get('message')||'Not provided')
-      ].join('\n');
+        'Name: '+payload.name,'Mobile: '+payload.phone,'Email: '+(payload.email||'Not provided'),
+        'City: '+(payload.city||'Not provided'),'Requirement: '+payload.requirement,
+        'Preferred contact: '+payload.method,'Message: '+(payload.message||'Not provided')
+      ].join('\\n');
       if(window.fbq && localStorage.getItem('jia-analytics-consent')==='yes') fbq('track','Lead');
-      document.getElementById('form-status').textContent='WhatsApp is opening with your enquiry details. Please press Send in WhatsApp to submit.';
-      window.open('https://wa.me/917405560002?text='+encodeURIComponent(msg),'_blank','noopener');
+      const status = document.getElementById('form-status');
+      status.textContent = 'Enquiry bheji ja rahi hai. WhatsApp khulne par Send dabakar humein message bhejein.';
+      const waWindow = window.open('about:blank','_blank');
+      fetch('https://script.google.com/macros/s/AKfycbxuPVFBH8QJkMbMTnYkXgCGsp0tQizHvnf4CwFPsnuK53_uRYmRtKTqS-grXEia0_Rq/exec', {
+        method: 'POST',
+        mode: 'no-cors',
+        headers: {'Content-Type': 'text/plain;charset=utf-8'},
+        body: JSON.stringify(payload),
+        keepalive: true
+      }).then(() => {
+        status.textContent = 'Enquiry Google Sheet ko bhej di gayi hai. WhatsApp mein Send dabana na bhoolein.';
+      }).catch(() => {
+        status.textContent = 'Google Sheet save ki pushti nahi mili. WhatsApp mein Send dabakar enquiry bhejein.';
+      });
+      if (waWindow) {
+        waWindow.location = 'https://wa.me/917405560002?text='+encodeURIComponent(msg);
+      } else {
+        status.textContent += ' Popup block hua ho sakta hai; WhatsApp button se message bhejein.';
+      }
     });
   </script>
 </body>
