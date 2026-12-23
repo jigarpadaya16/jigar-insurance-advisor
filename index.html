@@ -98,6 +98,36 @@
 
   
 
+
+    /* Premium header with LIC identity and advisor contact */
+    header nav{gap:18px}
+    .nav-lic-logo{width:78px;height:52px;object-fit:contain;background:#fff;border-radius:6px;padding:4px 7px;flex:0 0 auto}
+    .brand-copy{font-size:17px;line-height:1.25}
+    .brand-copy small{font-size:10px;letter-spacing:.5px;text-transform:none;color:#d4deeb}
+    .nav-contact{display:flex;flex-direction:column;line-height:1.25;white-space:nowrap}
+    .nav-contact a{color:var(--gold);font-weight:800;font-size:14px}
+    .nav-contact small{font-size:10px;color:#d4deeb}
+    .nav-cta{white-space:nowrap;padding:11px 14px;font-size:13px}
+    .about-photo-placeholder{min-height:370px;border:0;border-radius:16px;background:#f4f6f9;box-shadow:inset 0 0 0 1px #e5e9ef}
+    .review-card h3 small{font-size:12px;color:#778398;font-weight:600}
+    .review-disclaimer{background:#fff8e9;border:1px solid #ead8b1;border-radius:9px;padding:13px}
+    @media(max-width:1050px){.navlinks{gap:13px;font-size:12px}.nav-lic-logo{width:66px}.brand-copy{font-size:15px}.nav-cta{font-size:12px;padding:10px}}
+    @media(max-width:800px){
+      header nav{display:flex;flex-wrap:wrap;align-items:center}
+      header nav>.brand{width:calc(100% - 145px);min-width:0}
+      .nav-contact{margin-left:auto}
+      header nav>.nav-cta{width:100%;order:3}
+      .navlinks{display:none}
+      .nav-lic-logo{width:60px;height:44px}
+      .brand-copy{font-size:14px}
+    }
+    @media(max-width:420px){
+      header nav>.brand{width:100%}
+      .nav-contact{margin:0 auto 0 72px}
+      .nav-cta{width:100%}
+      .brand-copy small{font-size:9px}
+    }
+
     /* Service illustrations, trust steps, portrait placeholder and final lead form */
     .service-art{height:76px;width:100%;display:flex;align-items:center;justify-content:flex-start;margin:0 0 12px}
     .service-art svg{width:92px;height:72px;overflow:visible}
@@ -165,9 +195,10 @@
 <body>
   <div class="top"><div class="wrap"><span>सूरत, गुजरात में बीमा और वित्तीय योजना</span><span>Call / WhatsApp: +91 74055 60002</span></div></div>
   <header><nav class="wrap">
-    <a class="brand" href="#"><span class="brand-mark">J</span><span>Jigar Insurance Advisor<small>सोच-समझकर सही निर्णय लें</small></span></a>
+    <a class="brand" href="#" aria-label="Jigar Insurance Advisor home"><img class="nav-lic-logo" src="https://licindia.in/documents/d/guest/lic_log_updated" alt="LIC logo"><span class="brand-copy">Jigar Insurance Advisor<small>LIC Insurance Advisor · Jigar Kumar</small></span></a>
     <div class="navlinks"><a href="#services">हमारी सेवाएँ</a><a href="#about">मेरे बारे में</a><a href="#faq">सवाल-जवाब</a><a href="#contact">संपर्क</a></div>
-    <a class="btn btn-gold" href="#contact">मुफ्त सलाह के लिए संपर्क करें</a>
+    <div class="nav-contact"><a href="tel:+917405560002">+91 74055 60002</a><small>Call / WhatsApp</small></div>
+    <a class="btn btn-gold nav-cta" href="#contact">मुफ्त सलाह लें</a>
   </nav></header>
   <main>
     <section class="hero"><div class="wrap hero-grid hero-lead-grid">
@@ -177,7 +208,7 @@
         <p>जीवन की जिम्मेदारियाँ कभी रुकती नहीं। सही समय पर बीमा और वित्तीय योजना की जानकारी लेकर अपने परिवार के भविष्य के लिए सोच-समझकर कदम बढ़ाएँ।</p>
         <div class="hero-actions"><a class="btn btn-gold hero-cta" href="#enquiry-form">अपनी मुफ्त सलाह के लिए अभी फॉर्म भरें</a></div>
         <div class="hero-note">सरल हिंदी में मार्गदर्शन • आपकी जरूरत के अनुसार विकल्प • बिना किसी दबाव के जानकारी</div>
-        <div style="margin-top:20px"><img class="lic-official-logo" src="https://licindia.in/documents/d/guest/lic_log_updated" alt="भारतीय जीवन बीमा निगम - LIC का आधिकारिक लोगो"></div>
+        
       </div>
       <div class="hero-form-wrap">
         <div class="hero-form-heading"><span class="eyebrow">FREE PERSONAL GUIDANCE</span><h2>Get Your Free Guidance</h2><p>Share a few details. We will contact you to understand your needs.</p><div class="form-trust"><span>✓ Takes 1 minute</span><span>✓ No obligation</span><span>✓ Your details stay private</span></div></div>
@@ -207,10 +238,10 @@
     </div></section>
     <section class="why-section"><div class="wrap"><div class="section-head"><div class="eyebrow">हमारा तरीका</div><h2>मार्गदर्शन की प्रक्रिया आसान रखें</h2><p>आपकी enquiry से लेकर विकल्प समझने तक — हर कदम पर स्पष्ट जानकारी।</p></div><div class="why-steps"><article class="why-step"><b>01</b><h3>Enquiry भेजें</h3><p>अपना नाम, संपर्क और जरूरत बताएं।</p></article><article class="why-step"><b>02</b><h3>जरूरत पर चर्चा</h3><p>आपकी प्राथमिकताओं और सवालों को समझेंगे।</p></article><article class="why-step"><b>03</b><h3>विकल्प समझें</h3><p>लाभ, शर्तें, अपवाद और जोखिम देखकर निर्णय लें।</p></article></div></div></section>
     <section class="reviews" id="reviews"><div class="wrap"><div class="section-head"><div class="eyebrow">विश्वास और पारदर्शिता</div><h2>आपका अनुभव, हमारी बेहतर सेवा</h2><p>हम वास्तविक ग्राहकों की ईमानदार प्रतिक्रिया को महत्व देते हैं।</p></div><div class="review-cards">
-        <article class="review-card"><span class="review-tag">Life Insurance</span><div class="review-stars">Customer feedback slot</div><h3>जीवन बीमा ग्राहक का अनुभव</h3><p>यहाँ वास्तविक ग्राहक की अनुमति से उनका नाम, शहर और feedback जोड़ा जाएगा।</p><small>ग्राहक का नाम और शहर — जोड़ना बाकी</small></article>
-        <article class="review-card"><span class="review-tag">Health Insurance</span><div class="review-stars">Customer feedback slot</div><h3>Health Insurance ग्राहक का अनुभव</h3><p>यहाँ वास्तविक ग्राहक की अनुमति से उनका नाम, शहर और feedback जोड़ा जाएगा।</p><small>ग्राहक का नाम और शहर — जोड़ना बाकी</small></article>
-        <article class="review-card"><span class="review-tag">Retirement Planning</span><div class="review-stars">Customer feedback slot</div><h3>Retirement Planning ग्राहक का अनुभव</h3><p>यहाँ वास्तविक ग्राहक की अनुमति से उनका नाम, शहर और feedback जोड़ा जाएगा।</p><small>ग्राहक का नाम और शहर — जोड़ना बाकी</small></article>
-      </div><p class="review-disclaimer">ये review placeholders हैं, प्रकाशित ग्राहक testimonials नहीं। वास्तविक feedback मिलने पर ही इन्हें अपडेट किया जाएगा। <a class="btn btn-gold" href="https://wa.me/917405560002" target="_blank" rel="noopener">अपना Feedback भेजें</a></p></div></section>
+        <article class="review-card"><span class="review-tag">Life Insurance · Demo</span><div class="review-stars">काल्पनिक उदाहरण</div><h3>राहुल मेहता <small>· अहमदाबाद</small></h3><p>“जीवन बीमा के विकल्प और जरूरी शर्तें सरल भाषा में समझने में मदद मिली।”</p><small>केवल डिजाइन डेमो — वास्तविक ग्राहक समीक्षा नहीं</small></article>
+        <article class="review-card"><span class="review-tag">Health Insurance · Demo</span><div class="review-stars">काल्पनिक उदाहरण</div><h3>नेहा शाह <small>· सूरत</small></h3><p>“पॉलिसी के कवरेज, सीमाओं और जरूरी बातों को समझने में आसानी हुई।”</p><small>केवल डिजाइन डेमो — वास्तविक ग्राहक समीक्षा नहीं</small></article>
+        <article class="review-card"><span class="review-tag">Retirement Planning · Demo</span><div class="review-stars">काल्पनिक उदाहरण</div><h3>अमित पटेल <small>· वडोदरा</small></h3><p>“रिटायरमेंट की जरूरतों और योजना के विकल्पों पर स्पष्ट जानकारी मिली।”</p><small>केवल डिजाइन डेमो — वास्तविक ग्राहक समीक्षा नहीं</small></article>
+      </div><p class="review-disclaimer">ऊपर दिए गए नाम, शहर और feedback पूरी तरह काल्पनिक demo content हैं, वास्तविक ग्राहक testimonials नहीं। वेबसाइट सार्वजनिक करने से पहले इन्हें वास्तविक, अनुमति-प्राप्त ग्राहक reviews से बदलें। <a class="btn btn-gold" href="https://wa.me/917405560002" target="_blank" rel="noopener">अपना Feedback भेजें</a></p></div></section>
     <section id="faq"><div class="wrap"><div class="section-head"><div class="eyebrow">आपके सवाल</div><h2>अक्सर पूछे जाने वाले सवाल</h2></div><div class="faq-list">
       <details><summary>मुझे कौन-सा बीमा लेना चाहिए?</summary><p>यह आपकी उम्र, परिवार की जिम्मेदारियों, आय, बजट और जरूरतों पर निर्भर करता है। बिना जानकारी लिए कोई एक योजना सभी के लिए सही नहीं होती।</p></details>
       <details><summary>क्या WhatsApp पर जानकारी ले सकता/सकती हूँ?</summary><p>हाँ। आप WhatsApp पर संदेश भेज सकते हैं या नीचे दिया गया enquiry form भर सकते हैं।</p></details>
@@ -219,7 +250,7 @@
       <details><summary>क्या FD और बीमा एक ही चीज हैं?</summary><p>नहीं। FD जमा/बचत उत्पाद है, जबकि बीमा सुरक्षा या अन्य पॉलिसी लाभों के लिए होता है। दोनों की शर्तें अलग-अलग होती हैं।</p></details>
     </div></div></section>
     <section id="about"><div class="wrap about-grid">
-      <div class="about-photo-placeholder" role="img" aria-label="जिगर कुमार की professional photo यहाँ जोड़ी जाएगी"><div class="portrait-outline"><span>JK</span></div><strong>आपकी Professional Photo</strong><small>Photo upload होने पर यहाँ लगाई जाएगी</small></div>
+      <div class="about-photo-placeholder" aria-hidden="true"></div>
       <div class="about-panel"><h3>फैसला लेने से पहले पूरी जानकारी जरूरी है।</h3><p>अच्छी योजना की शुरुआत आपकी जरूरत, जिम्मेदारियों और भविष्य के लक्ष्यों को समझने से होती है।</p><ul class="ticks"><li>आपकी जरूरतों को समझना</li><li>उपयुक्त विकल्प और उनकी सीमाएँ बताना</li><li>आवेदन से पहले पॉलिसी की शर्तें समझना</li><li>अगले कदम में सहायता देना</li></ul></div>
       <div class="about-copy"><div class="eyebrow">आपका सलाहकार</div><h2>जिगर कुमार — सरल भाषा में सही जानकारी और व्यक्तिगत मार्गदर्शन।</h2><p>मैं जिगर कुमार, सूरत, गुजरात में बीमा सलाहकार हूँ। मैं परिवारों को बीमा और वित्तीय योजना के विकल्प सरल भाषा में समझने में मदद करता हूँ।</p><p>हर सुझाव आपकी जरूरत, पात्रता और आधिकारिक उत्पाद दस्तावेज़ों पर आधारित होना चाहिए। निर्णय से पहले लाभ, अपवाद, शुल्क और जोखिम समझें।</p><a class="btn btn-gold" href="#contact">Start a Conversation</a></div>
     </div></section>
