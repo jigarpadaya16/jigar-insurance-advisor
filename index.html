@@ -106,9 +106,30 @@
     <a class="btn btn-gold" href="#contact">मुफ्त सलाह के लिए संपर्क करें</a>
   </nav></header>
   <main>
-    <section class="hero"><div class="wrap hero-grid">
-      <div><div class="eyebrow">आपके परिवार की सुरक्षा और सपनों की योजना</div><h1>अगर कल परिवार को आपकी जरूरत पड़ी, तो क्या आपकी तैयारी पूरी है? आज ही भविष्य की सही योजना बनाएं।</h1><p>परिवार की सुरक्षा, बच्चों की पढ़ाई, स्वास्थ्य खर्च और रिटायरमेंट — हर बड़े लक्ष्य के लिए अपनी जरूरत के अनुसार विकल्प समझें। आसान हिंदी में व्यक्तिगत मार्गदर्शन पाएं।</p><div class="hero-actions"><a class="btn btn-gold" href="#contact">अपनी जरूरत बताएं — अभी संपर्क करें</a><a class="btn btn-outline" href="https://wa.me/917405560002" target="_blank" rel="noopener">WhatsApp पर बात करें</a></div><div class="hero-note">सरल हिंदी में समझाइश • आपकी जरूरत के अनुसार मार्गदर्शन • हर कदम पर सहायता</div><div style="margin-top:20px"><img class="lic-official-logo" src="https://licindia.in/documents/d/guest/lic_log_updated" alt="भारतीय जीवन बीमा निगम - LIC का आधिकारिक लोगो"></div></div>
-      <div><img class="hero-photo" src="family-studio.jpg.png" alt="सफेद स्टूडियो बैकग्राउंड पर भारतीय परिवार का पेशेवर पोर्ट्रेट"></div>
+    <section class="hero"><div class="wrap hero-grid hero-lead-grid">
+      <div class="hero-copy">
+        <div class="eyebrow">आपके परिवार के लिए एक जरूरी कदम</div>
+        <h1>आपके अपनों के <span class="gold-highlight">सपने अधूरे</span> न रहें।<br>उनके सुरक्षित कल की शुरुआत <span class="gold-highlight">आज ही</span> करें।</h1>
+        <p>जीवन की जिम्मेदारियाँ कभी रुकती नहीं। सही समय पर बीमा और वित्तीय योजना की जानकारी लेकर अपने परिवार के भविष्य के लिए सोच-समझकर कदम बढ़ाएँ।</p>
+        <div class="hero-actions"><a class="btn btn-gold hero-cta" href="#enquiry-form">अपनी मुफ्त सलाह के लिए अभी फॉर्म भरें</a></div>
+        <div class="hero-note">सरल हिंदी में मार्गदर्शन • आपकी जरूरत के अनुसार विकल्प • बिना किसी दबाव के जानकारी</div>
+        <div style="margin-top:20px"><img class="lic-official-logo" src="https://licindia.in/documents/d/guest/lic_log_updated" alt="भारतीय जीवन बीमा निगम - LIC का आधिकारिक लोगो"></div>
+      </div>
+      <div class="hero-form-wrap">
+        <div class="hero-form-heading"><span class="eyebrow">शुरुआत यहाँ से करें</span><h2>अपनी जानकारी साझा करें</h2><p>हम आपकी जरूरत समझकर आपसे संपर्क करेंगे।</p></div>
+      <form id="enquiry-form">
+        <div class="field"><label for="name">आपका पूरा नाम *</label><input id="name" name="name" autocomplete="name" required maxlength="80"></div>
+        <div class="field"><label for="phone">मोबाइल नंबर *</label><input id="phone" name="phone" inputmode="tel" autocomplete="tel" pattern="[0-9+ ()-]{8,18}" required></div>
+        <div class="field"><label for="email">ईमेल (वैकल्पिक)</label><input id="email" name="email" type="email" autocomplete="email"></div>
+        <div class="field"><label for="city">शहर</label><input id="city" name="city" value="Surat"></div>
+        <div class="field"><label for="requirement">आप किस विषय में सलाह चाहते हैं? *</label><select id="requirement" name="requirement" required><option value="">Select one</option><option>जीवन बीमा (Life Insurance)</option><option>स्वास्थ्य बीमा (Health Insurance)</option><option>रिटायरमेंट प्लानिंग</option><option>बच्चों की शिक्षा योजना</option><option>Savings / SIP</option><option>फिक्स्ड डिपॉजिट (FD)</option><option>Other</option></select></div>
+        <div class="field"><label for="method">आपसे किस माध्यम से संपर्क करें?</label><select id="method" name="method"><option>WhatsApp</option><option>Phone Call</option><option>Email</option></select></div>
+        <div class="field full"><label for="message">आपका सवाल या मिलने का सुविधाजनक समय (वैकल्पिक)</label><textarea id="message" name="message" maxlength="1000" placeholder="अपना सवाल या मिलने का सुविधाजनक दिन/समय लिखें।"></textarea></div>
+        <p class="form-note">नीचे क्लिक करके आप अपनी जानकारी enquiry का जवाब देने के लिए Jigar Insurance Advisor के साथ साझा करने की सहमति देते हैं। कृपया यहाँ पॉलिसी नंबर, पहचान दस्तावेज़ या संवेदनशील वित्तीय जानकारी न लिखें। Form submit करने पर enquiry CRM Google Sheet में भेजी जाएगी। WhatsApp खोलने या message Send करने की जरूरत नहीं है।</p>
+        <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+        <button class="btn btn-gold form-submit" type="submit">Enquiry Submit Karein</button>
+      </form>
+      </div>
     </div></section>
     <div class="trust-strip"><div class="wrap"><strong>सरल हिंदी में जानकारी</strong> &nbsp; • &nbsp; जरूरत के अनुसार मार्गदर्शन &nbsp; • &nbsp; सूरत, गुजरात</div></div>
     <section class="services" id="services"><div class="wrap"><div class="section-head"><div class="eyebrow">मैं आपकी कैसे मदद कर सकता हूँ</div><h2>आपके और आपके परिवार के सपनों के लिए योजना</h2><p>अपनी जरूरत बताइए — उपलब्ध विकल्पों को समझने में हम आपकी मदद करेंगे।</p></div>
