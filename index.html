@@ -190,7 +190,42 @@
     @media(max-width:800px){.hero-hook{font-size:clamp(25px,5.8vw,33px)!important}.hero-hook>span{white-space:normal}.hero-form-wrap{max-width:none}}
     @media(max-width:540px){.hero-hook{font-size:clamp(24px,6.5vw,29px)!important;line-height:1.3!important}.hero-form-wrap{padding:16px!important}.hero-form-wrap form{grid-template-columns:1fr 1fr!important}.hero-form-wrap .field.full,.hero-form-wrap .form-note,.hero-form-wrap .form-status,.hero-form-wrap .form-submit{grid-column:1/-1!important}.hero-form-wrap .form-submit{width:100%}}
 
-  </style>
+  
+    /* Clean white theme, including all sections */
+    :root{--navy:#15345b;--navy2:#234a75;--cream:#fff;--gold:#c69a3b;--ink:#243247;--muted:#687589;--line:#e7ebf0;--white:#fff}
+    body,main,section,.services,.contact,.final-enquiry,.cta-band,.trust-strip{background:#fff!important;color:var(--ink)}
+    header{background:#fff!important;color:var(--navy)!important;border-bottom:1px solid var(--line);box-shadow:0 3px 16px #1027470a}
+    header .brand,header .navlinks,header .navlinks a,header .nav-contact small,header .brand-copy small{color:var(--navy)!important}
+    .nav-contact a{color:#9a7026!important}
+    .nav-cta{background:var(--navy)!important;color:#fff!important}
+    .top{background:#f7f9fc!important;color:#526078!important;border-bottom:1px solid var(--line)}
+    .hero{background:#fff!important;color:var(--ink)!important;padding-top:60px}
+    .hero h1,.hero-form-heading h2,.section-head h2,.about-copy h2,.service h3{color:var(--navy)!important}
+    .hero p,.hero-note,.hero-copy>p{color:var(--muted)!important}
+    .hero .eyebrow,.section-head .eyebrow,.about-copy .eyebrow{color:#9a7026!important}
+    .hero-form-wrap,.final-form-card{background:#fff!important;border:1px solid var(--line);box-shadow:0 12px 35px #1027470d!important}
+    .services{background:#fff!important}
+    .service,.why-step,.faq-list details{background:#fff!important;border:1px solid var(--line)!important;box-shadow:0 8px 24px #10274708}
+    .about-grid{grid-template-columns:minmax(260px,.85fr) 1.15fr;gap:46px;align-items:center}
+    .about-photo-frame{width:100%;max-width:430px;justify-self:center;background:#fff;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 14px 35px #10274712}
+    .about-portrait{display:block;width:100%;height:auto;max-height:540px;object-fit:cover;object-position:center top}
+    .about-copy{background:#fff!important;color:var(--ink)}
+    .about-copy p{color:var(--muted)}
+    .about-points{padding-left:20px;color:#45536a;line-height:1.9}
+    .final-message,.about-panel{background:#fff!important;color:var(--ink)!important;border:1px solid var(--line);box-shadow:0 10px 30px #10274708}
+    .final-message h2,.final-message .eyebrow{color:var(--navy)!important}
+    .final-message p,.final-message ul,.final-contact{color:var(--muted)!important}
+    .final-contact{border-color:var(--line)}
+    .final-contact a{color:#9a7026!important}
+    .cta-band{border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+    .cta-band h2{color:var(--navy)}
+    .cta-band p{color:var(--muted)}
+    footer{background:#f7f9fc!important;color:#526078!important;border-top:1px solid var(--line)}
+    .disclaimer{color:#687589!important}
+    .review-cards,.reviews,.review-note{display:none!important}
+    @media(max-width:800px){.about-grid{grid-template-columns:minmax(0,1fr);gap:26px}.about-photo-frame{max-width:360px;width:min(100%,360px)}.about-portrait{max-height:470px;object-fit:cover}.about-copy{width:100%}}
+    @media(max-width:540px){.about-grid{gap:22px}.about-photo-frame{max-width:300px}.about-portrait{max-height:400px}.hero{padding:38px 0 48px}.hero-form-wrap{max-width:none}}
+</style>
 </head>
 <body>
   <div class="top"><div class="wrap"><span>सूरत, गुजरात में बीमा और वित्तीय योजना</span><span>Call / WhatsApp: +91 74055 60002</span></div></div>
@@ -237,22 +272,23 @@
       </div>
     </div></section>
     <section class="why-section"><div class="wrap"><div class="section-head"><div class="eyebrow">हमारा तरीका</div><h2>मार्गदर्शन की प्रक्रिया आसान रखें</h2><p>आपकी enquiry से लेकर विकल्प समझने तक — हर कदम पर स्पष्ट जानकारी।</p></div><div class="why-steps"><article class="why-step"><b>01</b><h3>Enquiry भेजें</h3><p>अपना नाम, संपर्क और जरूरत बताएं।</p></article><article class="why-step"><b>02</b><h3>जरूरत पर चर्चा</h3><p>आपकी प्राथमिकताओं और सवालों को समझेंगे।</p></article><article class="why-step"><b>03</b><h3>विकल्प समझें</h3><p>लाभ, शर्तें, अपवाद और जोखिम देखकर निर्णय लें।</p></article></div></div></section>
-    <section class="reviews" id="reviews"><div class="wrap"><div class="section-head"><div class="eyebrow">विश्वास और पारदर्शिता</div><h2>आपका अनुभव, हमारी बेहतर सेवा</h2><p>हम वास्तविक ग्राहकों की ईमानदार प्रतिक्रिया को महत्व देते हैं।</p></div><div class="review-cards">
-        <article class="review-card"><span class="review-tag">Life Insurance · Demo</span><div class="review-stars">काल्पनिक उदाहरण</div><h3>राहुल मेहता <small>· अहमदाबाद</small></h3><p>“जीवन बीमा के विकल्प और जरूरी शर्तें सरल भाषा में समझने में मदद मिली।”</p><small>केवल डिजाइन डेमो — वास्तविक ग्राहक समीक्षा नहीं</small></article>
-        <article class="review-card"><span class="review-tag">Health Insurance · Demo</span><div class="review-stars">काल्पनिक उदाहरण</div><h3>नेहा शाह <small>· सूरत</small></h3><p>“पॉलिसी के कवरेज, सीमाओं और जरूरी बातों को समझने में आसानी हुई।”</p><small>केवल डिजाइन डेमो — वास्तविक ग्राहक समीक्षा नहीं</small></article>
-        <article class="review-card"><span class="review-tag">Retirement Planning · Demo</span><div class="review-stars">काल्पनिक उदाहरण</div><h3>अमित पटेल <small>· वडोदरा</small></h3><p>“रिटायरमेंट की जरूरतों और योजना के विकल्पों पर स्पष्ट जानकारी मिली।”</p><small>केवल डिजाइन डेमो — वास्तविक ग्राहक समीक्षा नहीं</small></article>
-      </div><p class="review-disclaimer">ऊपर दिए गए नाम, शहर और feedback पूरी तरह काल्पनिक demo content हैं, वास्तविक ग्राहक testimonials नहीं। वेबसाइट सार्वजनिक करने से पहले इन्हें वास्तविक, अनुमति-प्राप्त ग्राहक reviews से बदलें। <a class="btn btn-gold" href="https://wa.me/917405560002" target="_blank" rel="noopener">अपना Feedback भेजें</a></p></div></section>
-    <section id="faq"><div class="wrap"><div class="section-head"><div class="eyebrow">आपके सवाल</div><h2>अक्सर पूछे जाने वाले सवाल</h2></div><div class="faq-list">
-      <details><summary>मुझे कौन-सा बीमा लेना चाहिए?</summary><p>यह आपकी उम्र, परिवार की जिम्मेदारियों, आय, बजट और जरूरतों पर निर्भर करता है। बिना जानकारी लिए कोई एक योजना सभी के लिए सही नहीं होती।</p></details>
-      <details><summary>क्या WhatsApp पर जानकारी ले सकता/सकती हूँ?</summary><p>हाँ। आप WhatsApp पर संदेश भेज सकते हैं या नीचे दिया गया enquiry form भर सकते हैं।</p></details>
-      <details><summary>क्या SIP में रिटर्न की गारंटी होती है?</summary><p>SIP बाजार से जुड़े निवेश का तरीका है। इसमें बाजार जोखिम रहता है और रिटर्न की गारंटी नहीं होती।</p></details>
-      <details><summary>Enquiry भेजने के बाद क्या होगा?</summary><p>Form भरकर Submit करें। आपकी enquiry CRM Google Sheet में भेजी जाएगी और हम आपसे संपर्क करेंगे।</p></details>
-      <details><summary>क्या FD और बीमा एक ही चीज हैं?</summary><p>नहीं। FD जमा/बचत उत्पाद है, जबकि बीमा सुरक्षा या अन्य पॉलिसी लाभों के लिए होता है। दोनों की शर्तें अलग-अलग होती हैं।</p></details>
+    <section id="faq"><div class="wrap"><div class="section-head"><div class="eyebrow">आपके सवाल</div><h2>अक्सर पूछे जाने वाले सवाल</h2><p>बीमा और वित्तीय विकल्पों को समझने से पहले कुछ सामान्य सवालों के जवाब।</p></div><div class="faq-list">
+      <details><summary>मुझे कौन-सा बीमा लेना चाहिए?</summary><p>यह आपकी उम्र, परिवार की जिम्मेदारियों, आय, बजट और जरूरतों पर निर्भर करता है। विकल्प समझकर ही निर्णय लें।</p></details>
+      <details><summary>जीवन बीमा लेने से पहले किन बातों को समझना चाहिए?</summary><p>प्रीमियम, बीमा राशि, पॉलिसी अवधि, लाभ, अपवाद, शर्तें और समय पर प्रीमियम भुगतान की जिम्मेदारी समझें।</p></details>
+      <details><summary>स्वास्थ्य बीमा में क्या-क्या देखना चाहिए?</summary><p>कवरेज, प्रतीक्षा अवधि, पहले से मौजूद बीमारी की शर्तें, कमरे की सीमा, सह-भुगतान और नेटवर्क अस्पतालों की जानकारी देखें।</p></details>
+      <details><summary>क्या SIP में रिटर्न की गारंटी होती है?</summary><p>नहीं। SIP निवेश का एक तरीका है। म्यूचुअल फंड बाजार जोखिम के अधीन होते हैं और रिटर्न की गारंटी नहीं होती।</p></details>
+      <details><summary>क्या FD और बीमा एक ही चीज हैं?</summary><p>नहीं। FD जमा उत्पाद है, जबकि बीमा पॉलिसी सुरक्षा या अन्य निर्धारित लाभों के लिए होती है। दोनों की शर्तें अलग हैं।</p></details>
+      <details><summary>रिटायरमेंट प्लानिंग कब शुरू करनी चाहिए?</summary><p>जितनी जल्दी आप अपनी आय, खर्च, लक्ष्य और समयावधि के अनुसार योजना समझना शुरू करें, उतना बेहतर तैयारी का अवसर मिल सकता है।</p></details>
+      <details><summary>बच्चों की शिक्षा के लिए योजना कैसे बनाएं?</summary><p>बच्चे की उम्र, अनुमानित शिक्षा खर्च, लक्ष्य की समयसीमा और आपकी बचत क्षमता को ध्यान में रखकर विकल्प समझें।</p></details>
+      <details><summary>क्या एक ही योजना सभी के लिए सही होती है?</summary><p>नहीं। हर व्यक्ति की जरूरत, बजट, पात्रता और जिम्मेदारियां अलग होती हैं। इसलिए विकल्प व्यक्तिगत जरूरत के अनुसार समझने चाहिए।</p></details>
+      <details><summary>Enquiry भेजने के बाद क्या होगा?</summary><p>आपकी जानकारी enquiry form के जरिए हमें मिलेगी। हम आपकी जरूरत समझने के लिए दिए गए संपर्क माध्यम से आपसे बात करेंगे।</p></details>
+      <details><summary>क्या WhatsApp पर जानकारी ले सकता/सकती हूँ?</summary><p>हाँ। आप WhatsApp बटन से संदेश भेज सकते हैं या enquiry form भरकर संपर्क का अनुरोध कर सकते हैं।</p></details>
+      <details><summary>क्या पॉलिसी लेने से पहले दस्तावेज पढ़ना जरूरी है?</summary><p>हाँ। आवेदन से पहले आधिकारिक brochure, benefit illustration, policy wording, exclusions और लागू शर्तें ध्यान से पढ़ें।</p></details>
+      <details><summary>क्या enquiry भेजने से पॉलिसी लेना जरूरी हो जाता है?</summary><p>नहीं। Enquiry केवल जानकारी और बातचीत का अनुरोध है। कोई निर्णय लेने से पहले सभी शर्तें समझें।</p></details>
     </div></div></section>
     <section id="about"><div class="wrap about-grid">
-      <div class="about-photo-placeholder" aria-hidden="true"></div>
-      <div class="about-panel"><h3>फैसला लेने से पहले पूरी जानकारी जरूरी है।</h3><p>अच्छी योजना की शुरुआत आपकी जरूरत, जिम्मेदारियों और भविष्य के लक्ष्यों को समझने से होती है।</p><ul class="ticks"><li>आपकी जरूरतों को समझना</li><li>उपयुक्त विकल्प और उनकी सीमाएँ बताना</li><li>आवेदन से पहले पॉलिसी की शर्तें समझना</li><li>अगले कदम में सहायता देना</li></ul></div>
-      <div class="about-copy"><div class="eyebrow">आपका सलाहकार</div><h2>जिगर कुमार — सरल भाषा में सही जानकारी और व्यक्तिगत मार्गदर्शन।</h2><p>मैं जिगर कुमार, सूरत, गुजरात में बीमा सलाहकार हूँ। मैं परिवारों को बीमा और वित्तीय योजना के विकल्प सरल भाषा में समझने में मदद करता हूँ।</p><p>हर सुझाव आपकी जरूरत, पात्रता और आधिकारिक उत्पाद दस्तावेज़ों पर आधारित होना चाहिए। निर्णय से पहले लाभ, अपवाद, शुल्क और जोखिम समझें।</p><a class="btn btn-gold" href="#contact">Start a Conversation</a></div>
+      <div class="about-photo-frame"><img class="about-portrait" src="assets/jigar-kumar.jpg" alt="Jigar Kumar, LIC Insurance Advisor" loading="lazy"></div>
+      <div class="about-copy"><div class="eyebrow">आपका सलाहकार</div><h2>जिगर कुमार — सरल भाषा में सही जानकारी और व्यक्तिगत मार्गदर्शन।</h2><p>मैं जिगर कुमार, सूरत, गुजरात में बीमा सलाहकार हूँ। मेरा उद्देश्य परिवारों को उनकी जरूरत, जिम्मेदारियों और भविष्य के लक्ष्यों के अनुसार बीमा और वित्तीय विकल्प सरल भाषा में समझने में मदद करना है।</p><p>अच्छी योजना की शुरुआत जरूरतों को समझने से होती है। विकल्पों के लाभ, सीमाएँ, अपवाद, शुल्क और जोखिम जानकर ही निर्णय लें।</p><ul class="about-points"><li>आपकी जरूरतों को समझना</li><li>उपयुक्त विकल्प और उनकी सीमाएँ बताना</li><li>आवेदन से पहले पॉलिसी की शर्तें समझाना</li><li>अगले कदम में सहायता देना</li></ul><a class="btn btn-gold" href="#contact">बातचीत शुरू करें</a></div>
     </div></section>
     <section class="contact final-enquiry" id="contact"><div class="wrap final-grid">
       <div class="final-message"><div class="eyebrow">आज का सही कदम, कल की राहत</div><h2>जब परिवार के सपने आपकी जिम्मेदारी हों, तो उनकी तैयारी भी आज से शुरू करें।</h2><p>बीमा और बचत के विकल्पों को समझने के लिए एक छोटा सा कदम उठाइए। अपनी जानकारी भेजें — हम आपकी जरूरत समझकर आपसे बात करेंगे।</p><ul><li>आपकी जरूरत के अनुसार बातचीत</li><li>सरल हिंदी में जानकारी</li><li>बिना किसी दबाव के निर्णय लेने का समय</li></ul><div class="final-contact">Jigar Insurance Advisor · Surat, Gujarat<br>Call / WhatsApp: <a href="https://wa.me/917405560002" target="_blank" rel="noopener">+91 74055 60002</a></div></div>
