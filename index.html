@@ -302,7 +302,7 @@
           <div class="field"><label for="final-method">Preferred Contact Method</label><select id="final-method" name="method"><option>WhatsApp</option><option>Phone Call</option><option>Email</option></select></div>
           <p class="form-note">By submitting, you agree that Jigar Insurance Advisor may contact you about this enquiry. Your details will be used to respond to your request.</p>
           <p class="form-status" id="final-form-status" role="status" aria-live="polite"></p>
-          <button class="btn btn-gold form-submit hero-cta" type="submit">Get My Free Guidance</button>
+          <button class="btn btn-gold form-submit hero-cta" type="submit">Submit</button>
         </form>
       </div>
     </div></section>
@@ -354,11 +354,11 @@
           status.textContent = 'Thank you. Your enquiry has been submitted. We will contact you soon.';
           form.reset();
           submitButton.disabled = false;
-          submitButton.textContent = 'Get My Free Guidance';
+          submitButton.textContent = 'Submit';
         }).catch(() => {
           status.textContent = 'Could not submit. Please check your internet connection and try again.';
           submitButton.disabled = false;
-          submitButton.textContent = 'Get My Free Guidance';
+          submitButton.textContent = 'Submit';
         });
       });
     }
